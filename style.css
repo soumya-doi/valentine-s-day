@@ -1,0 +1,47 @@
+body {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background-color: #ffc0cb; /* Romantic pink background */
+   font-family: sans-serif;
+   margin: 0;
+   overflow: hidden; /* Prevent scroll bars when the button moves */
+}
+.container {
+   text-align: center;
+   padding: 20px;
+   background: white;
+   border-radius: 10px;
+   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+   position: relative; /* Container for absolute positioning of the button */
+}
+h1 {
+   color: #e94d58;
+}
+.buttons {
+   margin-top: 20px;
+   position: relative; /* Needed to position buttons inside */
+   height: 100px; /* Give some space for the button to move initially */
+}
+button {
+   padding: 10px 20px;
+   font-size: 16px;
+   cursor: pointer;
+   border: none;
+   border-radius: 5px;
+   transition: all 0.3s ease; /* Smooth transition for movement */
+   position: absolute; /* Allows precise positioning with JS */
+   top: 50%;
+   transform: translateY(-50%);
+}
+#yesButton {
+   background-color: #54d358; /* Green for yes */
+   color: white;
+   left: 20%;
+}
+#noButton {
+   background-color: #f44336; /* Red for no */
+   color: white;
+   right: 20%;
+}
